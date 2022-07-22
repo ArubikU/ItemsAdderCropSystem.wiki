@@ -66,26 +66,26 @@ El "light-level" sirve para configurar el nivel de luz minimo para que la planta
 
 ![image](https://user-images.githubusercontent.com/102335860/180453184-e1e46844-a56e-4534-b42e-330d48aa4aee.png)
 
-time: Usado para deshabilitar el tiempo de crecimiento custom de las plantas
-no-fertilizer-msg: Se usa para remplazar <instance:fertilizer> si es que no hay ningun fertilizante (GENERIC)
-fertilizer.max: Establece el maximo de fertilizantes
-mythic-lib: habilitar o deshabilitar el uso de mythiclib en ciertas partes del complemento
-block-packets: Si enviar el cambio del bloque por packets o de una manera vanilla
-block-mode: Uso 100% para pruebas no tocar!
-max-water: El agua maxima de las instancias
-async-not-safe: Habilita metodos asyncronos (no es 100% seguro el funcionamiento)
-max-water-error: Mensaje enviado cuando se alcansa el agua maxima en una instancia (Soporta placeholder api , IacsPlaceholders, MiniMessage)
-water-identifier-msg: Es el mensaje enviado por el identificador al hacer click derecho a una instancia
-water-identifier: Es el id y namespace del identificador
-sprinkler: El bloque del rociador de agua
-bone-meal: true/false usado para habilitar o deshabilitar el bonemeal en plantas
-bone-meal-percent: 1 to 10 usado para la probabilidad de crecimiento con bonemeal
-farming_station: la con la que podras interactuar y convertirla a una instancia
-water_farming_station: la version humeda de la farming_station
-water-default: si habilitaras el uso default de WATER_BUCKET y WATER_POTION
-WATER_BUCKET: 1000 el agua que otorga el cubo de agua en la instancia
-WATER_BOTTLE: 250 el agua que otorga la botella de agua en la instancia
-items: -> Miralo en 
+* time: Usado para deshabilitar el tiempo de crecimiento custom de las plantas
+* no-fertilizer-msg: Se usa para remplazar <instance:fertilizer> si es que no hay ningun fertilizante (GENERIC)
+* fertilizer.max: Establece el maximo de fertilizantes
+* mythic-lib: habilitar o deshabilitar el uso de mythiclib en ciertas partes del complemento
+* block-packets: Si enviar el cambio del bloque por packets o de una manera vanilla
+* block-mode: Uso 100% para pruebas no tocar!
+* max-water: El agua maxima de las instancias
+* async-not-safe: Habilita metodos asyncronos (no es 100% seguro el funcionamiento)
+* max-water-error: Mensaje enviado cuando se alcansa el agua maxima en una instancia (Soporta placeholder api , IacsPlaceholders, MiniMessage)
+* water-identifier-msg: Es el mensaje enviado por el identificador al hacer click derecho a la instancia
+* water-identifier: Es el id y namespace del identificador
+* sprinkler: El bloque del rociador de agua
+* bone-meal: true/false usado para habilitar o deshabilitar el bonemeal en plantas
+* bone-meal-percent: 1 to 10 usado para la probabilidad de crecimiento con bonemeal
+* farming_station: la con la que podras interactuar y convertirla a una instancia
+* water_farming_station: la version humeda de la farming_station
+* water-default: si habilitaras el uso default de WATER_BUCKET y WATER_POTION
+* WATER_BUCKET: 1000 el agua que otorga el cubo de agua en la instancia
+* WATER_BOTTLE: 250 el agua que otorga la botella de agua en la instancia
+* items: -> Miralo en [config.items](https://github.com/ArubikU/ItemsAdderCropSystem/wiki/Spanish#configitems)
 
 ## config.items
-a
+ building
