@@ -37,3 +37,55 @@ gold: <- es usado para identificar la posible planta de "oro" en la que se puede
 
 gold-percent: <- la probabilidad de 0 a 10 de convertirse en su variante de oro
 ©️ Idea obtenida de Origin Realms
+
+## Loots
+### Los loots de las plantas se pueden cambiar?
+![image](https://user-images.githubusercontent.com/102335860/180451398-8529ddc1-9d8a-47c9-94db-8e9da65e6f06.png)
+
+Como se puede apreciar en la imagen el loot es 100% manejado por ItemsAdder.
+*El plugin auto dropea el loot al romper el farm block abajo del Estado*
+
+## Semillas y Base
+### Como crear la semilla para las plantas?
+
+![image](https://user-images.githubusercontent.com/102335860/180451603-74a1ca97-d421-41c7-b3c4-0d358bef35d1.png)
+
+Como podemos ver usa el "prefix" establecido anterior mente y luego el sufijo de "_seed" para establecer la semilla que al hacer click derecho en un farm block pondrá sobre el un bloque custom con id "namespace":"prefix"_stage_1
+El item que solo usa el prefix de id tiene algo especial y es 2 configs extras
+
+**_MOVED TO plants.yml_**
+
+![image](https://user-images.githubusercontent.com/102335860/180451911-c076723f-1912-475d-a006-29ec41ae50fa.png)
+
+El "extra-water" sirve para configurar si tomara mas o menos agua al crecer (es comparable al agua de config.yml ya que solo aumenta o resta no estable algo exacto)
+El "stages-grow" sirve para configurar cuantos Estados crecerá al momento de que crezcan las plantas puede ser un numero exacto , negativo o en un ratio usando el formato <num1>~<num2>
+El "light-level" sirve para configurar el nivel de luz minimo para que la planta cresca
+
+# Funciones y Configuracion
+## config.yml
+
+![image](https://user-images.githubusercontent.com/102335860/180453184-e1e46844-a56e-4534-b42e-330d48aa4aee.png)
+
+time: Usado para deshabilitar el tiempo de crecimiento custom de las plantas
+no-fertilizer-msg: Se usa para remplazar <instance:fertilizer> si es que no hay ningun fertilizante (GENERIC)
+fertilizer.max: Establece el maximo de fertilizantes
+mythic-lib: habilitar o deshabilitar el uso de mythiclib en ciertas partes del complemento
+block-packets: Si enviar el cambio del bloque por packets o de una manera vanilla
+block-mode: Uso 100% para pruebas no tocar!
+max-water: El agua maxima de las instancias
+async-not-safe: Habilita metodos asyncronos (no es 100% seguro el funcionamiento)
+max-water-error: Mensaje enviado cuando se alcansa el agua maxima en una instancia (Soporta placeholder api , IacsPlaceholders, MiniMessage)
+water-identifier-msg: Es el mensaje enviado por el identificador al hacer click derecho a una instancia
+water-identifier: Es el id y namespace del identificador
+sprinkler: El bloque del rociador de agua
+bone-meal: true/false usado para habilitar o deshabilitar el bonemeal en plantas
+bone-meal-percent: 1 to 10 usado para la probabilidad de crecimiento con bonemeal
+farming_station: la con la que podras interactuar y convertirla a una instancia
+water_farming_station: la version humeda de la farming_station
+water-default: si habilitaras el uso default de WATER_BUCKET y WATER_POTION
+WATER_BUCKET: 1000 el agua que otorga el cubo de agua en la instancia
+WATER_BOTTLE: 250 el agua que otorga la botella de agua en la instancia
+items: -> Miralo en 
+
+## config.items
+a
