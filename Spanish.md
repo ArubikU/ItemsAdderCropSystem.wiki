@@ -132,15 +132,12 @@ Acá podemos ver eventos y sus posibles acciones, condiciones y placeholders
 
 ### Acciones:
 
-*particle:{} -> : { "offset_x","offset_y","offset_z","particle","amout","speed","delay" }
-Útil para poder hacer efectos con partículas
-*sound:{} -> : {"sound","volume","pitch","delay"}
-Reproducir un sonido
+* particle:{} -> : { "offset_x","offset_y","offset_z","particle","amout","speed","delay" } Útil para poder hacer efectos con partículas
+* sound:{} -> : {"sound","volume","pitch","delay"} Reproducir un sonido usar formato: ambient.underwater.enter
+* actionbar,msg,system,tittle,subtittle :{} -> Sirve para enviar un "mensaje" del tipo de acción  (Usa MiniMessages Format) recuerda solo poner uno Ejemplo: msg:{message:"eres cool"} ~OnAddWater
+* command:{} -> {"command"}  Enviar un comando vía consola
 
-usar formato: ambient.underwater.enter
-*actionbar,msg,system,tittle,subtittle :{} -> Sirve para enviar un "mensaje" del tipo de acción 
-(Usa MiniMessages Format) recuerda solo poner uno Ejemplo: msg:{message:"eres cool"} ~OnAddWater
-*command:{} -> {"command"}  Enviar un comando vía consola
+** inside var {"delay"} es usado en cualquier accion como un delay despues del evento **
 
 ### Condición: 
 se usan dentro de la linea de evento para ejercerlo solo en cierto momento específicos.
