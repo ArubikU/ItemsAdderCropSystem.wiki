@@ -89,6 +89,7 @@ El "light-level" sirve para configurar el nivel de luz minimo para que la planta
 * worlds: Lista de mundos habilitados
 * water-take: Cuanta agua toma despues del timer
 * time-grow: (El tiempo en segundos del timer, con este crecen las plantas o se les quita tiempo restante para crecer)
+* events: todo el sistema de eventos (similar a mythicmobs) -> Miralo en [config.events](https://github.com/ArubikU/ItemsAdderCropSystem/wiki/Spanish#configevents)
 
 ## config.items
  En la config de items puedes poner items del ItemsAdder para usarlos como rellendores de agua
@@ -115,3 +116,38 @@ Como ven en el ejemplo hay varios tipos de funciones. Veámoslas
 
 ### reduceDurability:
   Similar a la de arriba pero para la durabilidad custom
+## config.events
+Acá podemos ver eventos y sus posibles acciones, condiciones y placeholders
+
+### Eventos disponibles:
+
+~OnAddWater -> Invocado cuando un jugador llena una instancia
+~OnTakeWater -> Invocado cuando el agua baja de nivel
+~OnSprinklerFill ->  Invocado cuando una instancia no es vaciada por tener un rociador cerca
+~BlockBreak ->  Invocado cuando un bloque custom es roto
+~RightClick -> Invocado cuando un bloque custom recibe un click derecho
+~LeftClick -> Invocado cuando un bloque custom recibe un click izquierdo
+~LeftClickAir -> Invocado cuando golpeas al aire con click izquierdo
+~RightClickAir -> Invocado cuando haces click derecho en el aire
+
+### Acciones:
+
+*particle:{} -> : { "offset_x","offset_y","offset_z","particle","amout","speed","delay" }
+Útil para poder hacer efectos con partículas
+*sound:{} -> : {"sound","volume","pitch","delay"}
+Reproducir un sonido
+
+usar formato: ambient.underwater.enter
+*actionbar,msg,system,tittle,subtittle :{} -> Sirve para enviar un "mensaje" del tipo de acción 
+(Usa MiniMessages Format) recuerda solo poner uno Ejemplo: msg:{message:"eres cool"} ~OnAddWater
+*command:{} -> {"command"}  Enviar un comando vía consola
+
+### Condición: 
+se usan dentro de la linea de evento para ejercerlo solo en cierto momento específicos.
+* {shifting=true} -> Si el jugador no esta agachado/shifteando se cancelara
+* {gamemode=CREATIVE} -> Se usara para veriricar el modo de juego que si no es el mismo es cancelado
+* {VanillaBlock=DIRT} -> Para verificar si el bloque interactuado es un bloque vanilla
+* {CustomBlock=croper:farm} ->  Para verificar si el bloque interactuado es un custom
+* {MB>=10} -> Para verificar si la cantidad de agua de la instancia es menor que y si es mayor se cancela
+* {MB<=10} -> Para verificar si la cantidad de agua de la instancia es mayor que y si es menor se cancela
+* {MB_EQ=10} -> Para verificar si la cantidad de agua de la instancia es igual al numero y si no lo es se cancela
