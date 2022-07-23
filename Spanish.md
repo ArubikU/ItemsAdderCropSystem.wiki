@@ -86,6 +86,32 @@ El "light-level" sirve para configurar el nivel de luz minimo para que la planta
 * WATER_BUCKET: 1000 el agua que otorga el cubo de agua en la instancia
 * WATER_BOTTLE: 250 el agua que otorga la botella de agua en la instancia
 * items: -> Miralo en [config.items](https://github.com/ArubikU/ItemsAdderCropSystem/wiki/Spanish#configitems)
+* worlds: Lista de mundos habilitados
+* water-take: Cuanta agua toma despues del timer
+* time-grow: (El tiempo en segundos del timer, con este crecen las plantas o se les quita tiempo restante para crecer)
 
 ## config.items
- building
+ En la config de items puedes poner items del ItemsAdder para usarlos como rellendores de agua
+
+![image](https://user-images.githubusercontent.com/102335860/180582561-85da2124-d2f7-47e9-bb0a-e8d7c294e957.png)
+
+Como ven en el ejemplo hay varios tipos de funciones. Veámoslas
+
+### toItem:
+  Esta función es usada para pasar el item a un ItemCustom o Item de Minecraft Vanilla,
+  contiene 1 parámetro propio cual es toItem que es usado para colocar la id del item si quieres que  
+  sea vanilla debes colocarle de sufijo "MC:" si no le colocas ese sufijo exacto sera tomo como un
+  item del ItemsAdder (No Soporta cantidades, ósea si tienes mas de 1 item igual se te establecera  
+  el item de la mano a 1 sin importar la cantidad)
+
+### reduceAmount:
+  Esta función es similar a la toItem pero con el cambio de que si soporta las cantidades de objetos 
+  y va consumiendo poco a poco.
+
+### reduceUsages:
+  Esta función sirve para remover los usos custom de un item del ItemsAdder, contiene 2 
+  parámetros propios, cuales son: usages (usado para determinar cuantos usos quitara) y 
+  remove que es para eliminar el item si los usos son menores / iguales a cero
+
+### reduceDurability:
+  Similar a la de arriba pero para la durabilidad custom
